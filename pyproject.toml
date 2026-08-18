@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steer-nonstop"
+version = "0.1.0"
+description = "A model-agnostic steering layer for nonstop, interruptible AI agent tasks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Loki" }]
+keywords = ["ai", "agent", "llm", "claude", "openai", "steering", "tool-calling"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []   # core has zero deps; adapters use vendor SDKs you install
+
+[project.optional-dependencies]
+claude = ["anthropic>=0.39"]
+openai = ["openai>=1.0"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/Sg-fit/nonStop"
+Source = "https://github.com/Sg-fit/nonStop"
+
+[tool.setuptools]
+packages = ["steer"]
